@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/set-state-in-effect */
 /* eslint-disable react-refresh/only-export-components */
 import { createContext, useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
-import { auth } from "../insforge/client";
+import { auth, db } from "../insforge/client";
 import type { EmployeeRole } from "../types";
 
 type AuthUser = {
@@ -54,7 +54,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // Fallback: if no role in metadata/profile, check the employees DB table
     if (!resolvedRole) {
-      const { db } = await import("../insforge/client");
       const empCheck = await db
         .from("employees")
         .select("id")

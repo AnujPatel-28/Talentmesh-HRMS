@@ -1,0 +1,3 @@
+[mcp_servers.insforge]
+command = "npx"
+args = ["codex", "mcp", "start", "insforge"]

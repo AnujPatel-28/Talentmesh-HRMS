@@ -1,0 +1,21 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Anuj\Desktop\Talentmesh HRMS\.npmrc
+5 silly config load:file:C:\Users\Anuj\.npmrc
+6 silly config load:file:C:\Users\Anuj\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec @insforge/cli link --project-id ***
+8 verbose argv "exec" "--yes" "--cache" ".npm-cache" "--" "@insforge/cli" "link" "--project-id" "***"
+9 verbose logfile logs-max:10 dir:C:\Users\Anuj\Desktop\Talentmesh HRMS\.npm-cache\_logs\2026-04-21T10_15_34_178Z-
+10 verbose logfile C:\Users\Anuj\Desktop\Talentmesh HRMS\.npm-cache\_logs\2026-04-21T10_15_34_178Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET 200 https://registry.npmjs.org/@insforge%2fcli 1026ms (cache miss)
+14 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+15 verbose cwd C:\Users\Anuj\Desktop\Talentmesh HRMS
+16 verbose os Windows_NT 10.0.26200
+17 verbose node v24.12.0
+18 verbose npm  v11.6.2
+19 verbose exit -1073740791
+20 verbose code -1073740791
